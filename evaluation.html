@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Mathbooz - Evaluation</title>
+  <link rel="stylesheet" href="Style.css">
+  <style>
+    .evaluation-container {
+      max-width: 600px;
+      margin: 50px auto;
+      background: white;
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+      text-align: center;
+    }
+
+    .evaluation-container h2 {
+      color: #1D5375;
+      margin-bottom: 20px;
+    }
+
+    .score {
+      font-size: 28px;
+      font-weight: bold;
+      color: #3498db;
+      margin: 15px 0;
+    }
+
+    .progress-bar {
+      background: #eee;
+      border-radius: 20px;
+      overflow: hidden;
+      margin: 20px 0;
+      height: 25px;
+    }
+
+    .progress {
+      background: #27ae60;
+      height: 100%;
+      width: 75%; /* Example: 75% score */
+      text-align: center;
+      color: white;
+      font-weight: bold;
+      line-height: 25px;
+    }
+
+    .feedback {
+      font-size: 20px;
+      margin: 15px 0;
+      color: #2c3e50;
+    }
+
+    .buttons {
+      margin-top: 20px;
+    }
+
+    .buttons a {
+      display: inline-block;
+      margin: 10px;
+      padding: 10px 20px;
+      background: #3498db;
+      color: white;
+      text-decoration: none;
+      border-radius: 5px;
+      font-weight: bold;
+    }
+
+    .buttons a:hover {
+      background: #1D5375;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Evaluate with Mathbooz</h1>
+    <nav>
+      <a href="Home.html">Home</a>
+      <a href="practice.html">Practice</a>
+      <a href="evaluation.html">Evaluation</a>
+      <a href="resources.html">Resources</a>
+      <a href="about.html">About</a>
+      <a href="auth.html">Login</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="evaluation-container">
+      <h2>Evaluation score</h2>
+      <p class="score">5 / 6</p> <!-- Static score -->
+
+      <div class="progress-bar">
+        <div class="progress">83.33%</div> <!-- Static progress -->
+      </div>
+
+      <p class="feedback">🌟 Great job! You're almost there. Lets grind up Further!!</p> <!-- Static feedback -->
+
+      <div class="buttons">
+        <a href="practice.html">Retry Practice</a>
+        <a href="index.html">Back to Home</a>
+      </div>
+    </div>
+  </main>
+</body>
+</html>
